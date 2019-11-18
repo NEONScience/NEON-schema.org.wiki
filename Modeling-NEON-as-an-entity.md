@@ -187,6 +187,7 @@ Use the EDAM ontology for microbial ecology?
 }
 </pre>
 
-Review the JSON at https://json-ld.org/playground/. 
+Review the JSON at https://json-ld.org/playground/. This is a partially expanded network graph from inserting the above JSON-LD into the playground.
+![](https://github.com/NEONScience/NEON-schema.org/blob/master/assets/example_network_graph.png) 
 
 
