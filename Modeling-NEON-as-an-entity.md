@@ -187,3 +187,6 @@ Use the EDAM ontology for microbial ecology?
 }
 </pre>
 
+Review the JSON at https://json-ld.org/playground/. 
+
+
